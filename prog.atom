@@ -1,0 +1,53 @@
+1 (MUL, 2, 2, 5)
+1 (MUL, '4', 1, 6)
+1 (MUL, 6, 3, 7)
+1 (SUB, 5, 7, 8)
+1 (MOV, 8, 4)
+1 (LT, 4, '0', 9)
+1 (EQ, 9, '0', L1)
+1 (OUT, 0, )
+1 (JMP, , , L2)
+1 (LBL, , , L1)
+1 (EQ, 4, '0', 10)
+1 (EQ, 10, '0', L3)
+1 (OUT, 1, )
+1 (JMP, , , L4)
+1 (LBL, , , L3)
+1 (OUT, 2, )
+1 (LBL, , , L4)
+1 (LBL, , , L2)
+1 (RET, , , 4)
+2 (IN, , 12)
+2 (IN, , 13)
+2 (IN, , 14)
+2 (PARAM, , , 12)
+2 (PARAM, , , 13)
+2 (PARAM, , , 14)
+2 (CALL, 0, , 16)
+2 (MOV, 16, 15)
+2 (RET, , , '0')
+
+SYMBOL TABLE
+codename	kind	type	len	init	scope	offset
+0	sqRoots	func	int	3	0	-1	-1
+1	x	var	int	-1	0	1	-1
+2	y	var	int	-1	0	1	-1
+3	z	var	int	-1	0	1	-1
+4	result	var	int	-1	0	1	-1
+5	[tmp1]	var	int	-1	0	1	-1
+6	[tmp2]	var	int	-1	0	1	-1
+7	[tmp3]	var	int	-1	0	1	-1
+8	[tmp4]	var	int	-1	0	1	-1
+9	[tmp5]	var	int	-1	0	1	-1
+10	[tmp6]	var	int	-1	0	1	-1
+11	main	func	int	0	0	-1	-1
+12	a	var	int	-1	0	2	-1
+13	b	var	int	-1	0	2	-1
+14	c	var	int	-1	0	2	-1
+15	d	var	int	-1	0	2	-1
+16	[tmp7]	var	int	-1	0	2	-1
+
+STRING TABLE
+0 No real roots\n
+1 One root\n
+2 Two roots\n
